@@ -1,12 +1,12 @@
 const initialStock = {
-  燦: 27,
-  旻: 27,
-  彬: 27,
-  辰: 27,
-  城: 31,
-  菲: 31,
-  玟: 25,
-  寅: 27
+  燦: 17,
+  旻: 17,
+  彬: 18,
+  辰: 18,
+  城: 18,
+  菲: 18,
+  玟: 18,
+  寅: 18
 };
 
 const FULL_SET_MEMBERS = Object.keys(initialStock);
